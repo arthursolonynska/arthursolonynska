@@ -1,16 +1,20 @@
-## Hi there 👋
+- Nome: Arthur Solonynska Silva 
 
-<!--
-**arthursolonynska/arthursolonynska** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+- Curso: Informática
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+- Instituição: Instituto Federal Catarinense (IFC)
+
+
+- Hobbies: Gosto de assistir filmes
+
+
+- Oque mais gosta no curso: Da Escola
+
+
+- Objetivo Profissional: Ator
+
+
+
+
