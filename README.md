@@ -10,7 +10,7 @@
 - Hobbies: Gosto de assistir filmes
 
 
-- Oque mais gosta no curso: Da Escola
+- Oque mais gosta no curso: Dos colegas
 
 
 - Objetivo Profissional: Ator
